@@ -1,0 +1,57 @@
+
+.page-header {
+    background-color: #c29500;
+    margin-top: 0;
+    padding: 35px 35px 35px 60px;
+}
+
+.page-header h1, .page-header h1 a, .page-header h1 a:visited, .page-header h1 a:active {
+    color: #ffffff;
+    font-size: 45pt;
+    text-decoration: rgb(206, 107, 26);
+    }
+
+.content {
+    margin-left: 60px;
+    background-color: #000000;
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Brush Script';
+    color: honeydew;
+}
+
+.date {
+    color: #ffffff;
+}
+
+.save {
+    float: right;
+    color: #c29500;
+    font-size: 15pt;
+}
+
+.post-form textarea, .post-form input {
+    width: 200%;
+    font-size: 15pt;
+    background-color: #000000;
+    color:#ffffff
+}
+
+.top-menu, .top-menu:hover, .top-menu:visited {
+    color: #ffffff;
+    float: right;
+    font-size: 26pt;
+    margin-right: 20px;
+}
+
+.post {
+    margin-bottom: 90px;
+    color: rgb(199, 196, 0);
+    font-family: 'Copperplate';
+    font-size: 20pt;
+}
+
+.post h2 a, .post h2 a:visited {
+    color: #ffffff;
+}
